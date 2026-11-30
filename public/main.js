@@ -21,9 +21,10 @@ function hero(p) {
   const sink = Math.pow(seg(0.74, 0.86), 2);
   const moving = travel > 0 && travel < 1;
   const x = -18 + 128 * travel;
-  const hop = moving ? -10 * Math.abs(Math.sin(travel * Math.PI * 7)) : 0;
-  const y = 600 * (1 - rise) + hop - 10 * Math.sin(Math.PI * grin) + 700 * sink;
-  const rot = moving ? 4 * Math.sin(travel * Math.PI * 14) : 4 * Math.sin(grin * Math.PI * 2);
+  // Reduced motion: keep the scroll-driven chomp (the user controls it) but drop the hop and wobble.
+  const hop = moving && !reduce ? -10 * Math.abs(Math.sin(travel * Math.PI * 7)) : 0;
+  const y = 600 * (1 - rise) + hop - (reduce ? 0 : 10 * Math.sin(Math.PI * grin)) + 700 * sink;
+  const rot = reduce ? 0 : moving ? 4 * Math.sin(travel * Math.PI * 14) : 4 * Math.sin(grin * Math.PI * 2);
   mascot.style.left = x.toFixed(2) + '%';
   mascot.style.transform = 'translate(-50%,-50%) translateY(' + y.toFixed(1) + 'px) rotate(' + rot.toFixed(1) + 'deg)';
   mascot.style.opacity = p < 0.06 || p >= 0.86 ? 0 : 1;
@@ -140,7 +141,7 @@ const heroSec = $('hero'), clientSec = $('clients'), modSec = $('modules');
 let ticking = false;
 function update() {
   ticking = false;
-  hero(reduce ? 1 : progress(heroSec));
+  hero(progress(heroSec));
   clients(reduce ? 0 : progress(clientSec));
   modules(reduce ? 1 : progress(modSec));
 }

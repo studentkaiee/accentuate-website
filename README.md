@@ -1,6 +1,31 @@
 # Accentuate website
 
-Static homepage for Accentuate: plain HTML, CSS and JavaScript with no framework and no build step.
+The marketing homepage for **Accentuate**, a full cloud ERP for small and growing businesses in
+Singapore (CRM, quotations, invoicing, accounting, POS, inventory and more in one system), with the
+message "Enterprise software. No markup."
+
+The page tells that story through scroll-driven animation:
+
+- **Hero:** a round blue mascot pops up and chomps the word "markup." from left to right as you scroll.
+- **How we work:** four steps from sign-up to running the whole business in one system.
+- **Previous clients:** client names drift past at different speeds.
+- **Modules board:** one sale flows through CRM, quotations, invoicing, inventory, delivery and
+  accounting; visitors can also tap any module to read what it does.
+- **Contact:** a call to action to email the team.
+
+It supports light and dark mode, works at phone width, and respects the reduced-motion setting
+(the mascot still moves as you scroll, without the bouncing).
+
+## Technology used
+
+- **HTML, CSS and vanilla JavaScript.** No framework, no dependencies, no build step.
+- **Inline SVG** for the mascot. Its mouth and teeth are redrawn in JavaScript each frame.
+- **Scroll-linked animation** in JavaScript using `requestAnimationFrame`, with `position: sticky`
+  sections that stay pinned while you scroll through them.
+- **Modern CSS:** `light-dark()` colour tokens for dark mode, CSS masks to "eat" the word, and
+  scroll-driven animations (`animation-timeline: view()`) where the browser supports them.
+- **Google Fonts:** Space Grotesk (headings) and Inter (body text).
+- **Hosting:** Vercel, serving the `public/` folder as a static site, deployed from GitHub.
 
 ```
 public/

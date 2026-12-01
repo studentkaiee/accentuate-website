@@ -58,7 +58,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 30px; font-size: 15px; align-items: center">
 <a href="/" class="nav-trigger">Home</a>
 <div class="nav-item">
-<button type="button" class="nav-trigger" aria-haspopup="true" style="color: #1D4ED8">Odoo ERP <span aria-hidden="true" style="font-size: 10px">▾</span></button>
+<button type="button" class="nav-trigger" aria-haspopup="true" style="color: #1D4ED8" aria-current="page">Odoo ERP <span aria-hidden="true" style="font-size: 10px">▾</span></button>
 <div class="nav-menu">
 <a href="#top" class="nav-overview">Odoo ERP Overview</a>
 <a href="#platform"><span style="font-weight: 600; color: #5B6880">/01</span> · What Is Odoo</a>
@@ -67,6 +67,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 <a href="#process"><span style="font-weight: 600; color: #5B6880">/08</span> · Implementation Process</a>
 <a href="#industries"><span style="font-weight: 600; color: #5B6880">/09</span> · Industries</a>
 <a href="#faq"><span style="font-weight: 600; color: #5B6880">/10</span> · FAQ</a>
+</div>
+</div>
+<div class="nav-item">
+<button type="button" class="nav-trigger" aria-haspopup="true">Cybersecurity <span aria-hidden="true" style="font-size: 10px">▾</span></button>
+<div class="nav-menu">
+<a href="/cybersecurity" class="nav-overview">Cybersecurity Overview</a>
+<a href="/cybersecurity#products"><span style="font-weight: 600; color: #5B6880">/01</span> · Our Products</a>
+<a href="/cybersecurity#acronis"><span style="font-weight: 600; color: #5B6880">/02</span> · Acronis Cyber Protect</a>
+<a href="/cybersecurity#endpoint"><span style="font-weight: 600; color: #5B6880">/03</span> · Endpoint Protection</a>
+<a href="/cybersecurity#edr"><span style="font-weight: 600; color: #5B6880">/04</span> · EDR &amp; Threat Response</a>
+<a href="/cybersecurity#compare"><span style="font-weight: 600; color: #5B6880">/05</span> · Compare</a>
+<a href="/cybersecurity#assessment"><span style="font-weight: 600; color: #5B6880">/06</span> · How We Help</a>
 </div>
 </div>
 <a href="#contact" class="nav-trigger">Contact</a>
@@ -362,8 +374,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 <div style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0 0 6px; font-weight: 600; color: #FFFFFF">Follow</p><a href="https://www.facebook.com/accentuateSG/" style="color: #C9D3E3">Facebook</a><a href="http://linkedin.com/company/accentuatesg" style="color: #C9D3E3">LinkedIn</a><a href="https://www.youtube.com/channel/UCPznpspFbtbju0n_rxiWEAw" style="color: #C9D3E3">YouTube</a></div>
 </div>
 </div>
-<nav aria-label="Footer" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 40px; display: flex; flex-wrap: wrap; gap: 12px 32px">
-<a href="/" style="color: #C9D3E3">Home</a><a href="#platform" style="color: #C9D3E3">What Is Odoo</a><a href="#apps" style="color: #C9D3E3">Odoo Applications</a><a href="#services" style="color: #C9D3E3">Odoo Services</a><a href="#process" style="color: #C9D3E3">Implementation Process</a><a href="#industries" style="color: #C9D3E3">Industries</a><a href="#faq" style="color: #C9D3E3">FAQ</a>
+<nav aria-label="Footer" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 40px 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0 0 6px; font-weight: 600; color: #FFFFFF">Odoo ERP</p>
+<a href="#top" style="color: #C9D3E3">Odoo ERP Overview</a><a href="#platform" style="color: #C9D3E3">What Is Odoo</a><a href="#apps" style="color: #C9D3E3">Odoo Applications</a><a href="#services" style="color: #C9D3E3">Odoo Services</a><a href="#process" style="color: #C9D3E3">Implementation Process</a><a href="#industries" style="color: #C9D3E3">Industries</a><a href="#faq" style="color: #C9D3E3">FAQ</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0 0 6px; font-weight: 600; color: #FFFFFF">Cybersecurity</p>
+<a href="/cybersecurity" style="color: #C9D3E3">Cybersecurity Overview</a><a href="/cybersecurity#products" style="color: #C9D3E3">Our Products</a><a href="/cybersecurity#acronis" style="color: #C9D3E3">Acronis Cyber Protect</a><a href="/cybersecurity#endpoint" style="color: #C9D3E3">Endpoint Protection</a><a href="/cybersecurity#edr" style="color: #C9D3E3">EDR &amp; Threat Response</a><a href="/cybersecurity#compare" style="color: #C9D3E3">Compare</a><a href="/cybersecurity#assessment" style="color: #C9D3E3">How We Help</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0 0 6px; font-weight: 600; color: #FFFFFF">Accentuate</p>
+<a href="/" style="color: #C9D3E3">Home</a><a href="#contact" style="color: #C9D3E3">Contact Us</a>
+</div>
 </nav>
 <div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #22385C; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #9FB0CC">
 <span>© 2026 Accentuate Pte Ltd. Odoo is a trademark of Odoo S.A.</span>

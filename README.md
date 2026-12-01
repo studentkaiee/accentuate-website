@@ -12,9 +12,13 @@ The page tells that story through scroll-driven animation:
   accounting; visitors can also tap any module to read what it does.
 - **Contact:** a call to action to email the team.
 
-A second page, **Odoo ERP** (`/odoo-erp`), covers Accentuate's Odoo services: what Odoo is,
-applications, implementation phases, services, process, industries and an FAQ. It was converted
-from the Accentuate Homepage Redesign design canvas and uses that design's look (Manrope + Inter).
+Two more pages were converted from the Accentuate Homepage Redesign design canvas and use that
+design's look (Manrope + Inter):
+
+- **Odoo ERP** (`/odoo-erp`): what Odoo is, applications, implementation phases, services,
+  process, industries and an FAQ.
+- **Cybersecurity** (`/cybersecurity`): Acronis Cyber Protect, endpoint protection, EDR and threat
+  response, a product comparison, how we help, grant support and an FAQ.
 
 It supports light and dark mode, works at phone width, and respects the reduced-motion setting
 (the mascot still moves as you scroll, without the bouncing).
@@ -33,8 +37,9 @@ It supports light and dark mode, works at phone width, and respects the reduced-
 ```
 public/
   index.html   home page markup
-  odoo-erp.html  Odoo ERP page (self-contained: its styles are inline)
-  logo.png     Accentuate logo (used on the Odoo ERP page)
+  odoo-erp.html       Odoo ERP page (self-contained: its styles are inline)
+  cybersecurity.html  Cybersecurity page (self-contained: its styles are inline)
+  logo.png     Accentuate logo (used on the Odoo ERP and Cybersecurity pages)
   styles.css   all styles (light and dark mode)
   main.js      scroll animations and the clickable modules board
   favicon.svg
@@ -73,5 +78,7 @@ vercel --prod # production
 
 - Odoo ERP page: replace the illustrative hero panel, the team photo and the Odoo Silver Partner
   logo placeholders with real images.
+- Cybersecurity page: fill in the [CONFIRM] cells in the comparison table and the managed-service
+  scope in the FAQ.
 - Swap the placeholder "A" badge for Accentuate's real logo.
 - Confirm brand colours and the module descriptions with Accentuate.

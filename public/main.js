@@ -51,6 +51,7 @@ function hero(p) {
 
   const pop = seg(0.86, 0.97);
   caption.style.opacity = Math.min(1, pop * 1.6).toFixed(3);
+  caption.style.visibility = pop > 0 ? 'visible' : 'hidden'; // its buttons can't be tabbed to while invisible
   caption.style.transform = 'translateY(' + (40 * (1 - ease(pop))).toFixed(1) + 'px) scale(' + (0.9 + 0.1 * ease(pop) + 0.04 * Math.sin(Math.PI * pop)).toFixed(3) + ')';
   cue.style.opacity = (1 - seg(0.02, 0.15)).toFixed(3);
 }

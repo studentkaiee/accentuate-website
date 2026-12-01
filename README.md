@@ -12,15 +12,16 @@ The page tells that story through scroll-driven animation:
   accounting; visitors can also tap any module to read what it does.
 - **Contact:** a call to action to email the team.
 
-Two more pages were converted from the Accentuate Homepage Redesign design canvas and use that
-design's look (Manrope + Inter):
+Two more pages were converted from the Accentuate Homepage Redesign design canvas. All three pages
+share one look (Manrope + Inter, light background, navy bands, blue accent) and the same utility
+bar, header with dropdown menus, and footer:
 
 - **Odoo ERP** (`/odoo-erp`): what Odoo is, applications, implementation phases, services,
   process, industries and an FAQ.
 - **Cybersecurity** (`/cybersecurity`): Acronis Cyber Protect, endpoint protection, EDR and threat
   response, a product comparison, how we help, grant support and an FAQ.
 
-It supports light and dark mode, works at phone width, and respects the reduced-motion setting
+The site works at phone width and respects the reduced-motion setting
 (the mascot still moves as you scroll, without the bouncing).
 
 ## Technology used
@@ -29,9 +30,9 @@ It supports light and dark mode, works at phone width, and respects the reduced-
 - **Inline SVG** for the mascot. Its mouth and teeth are redrawn in JavaScript each frame.
 - **Scroll-linked animation** in JavaScript using `requestAnimationFrame`, with `position: sticky`
   sections that stay pinned while you scroll through them.
-- **Modern CSS:** `light-dark()` colour tokens for dark mode, CSS masks to "eat" the word, and
+- **Modern CSS:** colour tokens as CSS variables, CSS masks to "eat" the word, and
   scroll-driven animations (`animation-timeline: view()`) where the browser supports them.
-- **Google Fonts:** Space Grotesk (headings) and Inter (body text).
+- **Google Fonts:** Manrope (headings) and Inter (body text).
 - **Hosting:** Vercel, serving the `public/` folder as a static site, deployed from GitHub.
 
 ```
@@ -40,7 +41,7 @@ public/
   odoo-erp.html       Odoo ERP page (self-contained: its styles are inline)
   cybersecurity.html  Cybersecurity page (self-contained: its styles are inline)
   logo.png     Accentuate logo (used on the Odoo ERP and Cybersecurity pages)
-  styles.css   all styles (light and dark mode)
+  styles.css   home page styles
   main.js      scroll animations and the clickable modules board
   favicon.svg
 vercel.json    tells Vercel to serve /public
@@ -72,7 +73,8 @@ vercel --prod # production
 ## Editing content
 
 - Module descriptions: `flow` and `about` in `main.js`.
-- Colours: the CSS variables at the top of `styles.css` (`--accent`, `--ink`, `--bg`, `--band`).
+- Colours: the CSS variables at the top of `styles.css` (`--accent`, `--ink`, `--bg`, `--navy`). The
+  Odoo ERP and Cybersecurity pages use the same hex values inline.
 
 ## Still to do before launch
 
@@ -80,5 +82,4 @@ vercel --prod # production
   logo placeholders with real images.
 - Cybersecurity page: fill in the [CONFIRM] cells in the comparison table and the managed-service
   scope in the FAQ.
-- Swap the placeholder "A" badge for Accentuate's real logo.
 - Confirm brand colours and the module descriptions with Accentuate.

@@ -56,7 +56,8 @@ function hero(p) {
 }
 
 /* ---------- modules: one sale flows through, or tap a tile ---------- */
-const grid = ['CRM', 'Quotations', 'Invoicing', 'POS', 'Inventory', 'Accounting', 'Purchasing', 'Warehousing', 'Delivery Orders'];
+// Laid out in flow order, so the sale moves left to right across each row of the 3x3 board.
+const grid = ['CRM', 'Quotations', 'Invoicing', 'Inventory', 'Delivery Orders', 'Accounting', 'POS', 'Purchasing', 'Warehousing'];
 const flow = [
   ['CRM', 'A new customer is added once. That’s the only time anyone types their details.'],
   ['Quotations', 'Send them a quote that already knows who they are.'],
@@ -91,8 +92,16 @@ const tiles = grid.map((name) => {
   b.addEventListener('click', () => { picked = name; pickedAt = lastM; modules(lastM); });
   li.appendChild(b);
   tilesEl.appendChild(li);
-  return { name, b, badge, idx: flowIdx(name) };
+  return { name, li, b, badge, idx: flowIdx(name) };
 });
+// Tiles slide in from the left as the board scrolls into view, column by column.
+function reveal(e) {
+  tiles.forEach(({ li }, i) => {
+    const t = ease(cl((e - (i % 3) * 0.16 - Math.floor(i / 3) * 0.05) / 0.45));
+    li.style.opacity = t.toFixed(3);
+    li.style.transform = reduce ? '' : 'translateX(' + (-80 * (1 - t)).toFixed(1) + 'px)';
+  });
+}
 function modules(m) {
   lastM = m;
   if (picked && Math.abs(m - pickedAt) >= 0.08) picked = null;
@@ -117,7 +126,9 @@ let ticking = false;
 function update() {
   ticking = false;
   hero(progress(heroSec));
-  modules(reduce ? 1 : progress(modSec));
+  // Reduced motion still steps through the flow on scroll (state changes, not movement).
+  modules(progress(modSec));
+  reveal(cl((innerHeight - tilesEl.getBoundingClientRect().top) / (innerHeight * 0.6)));
 }
 function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
 addEventListener('scroll', onScroll, { passive: true });

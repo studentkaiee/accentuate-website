@@ -8,10 +8,13 @@ The page tells that story through scroll-driven animation:
 
 - **Hero:** a round blue mascot pops up and chomps the word "markup." from left to right as you scroll.
 - **How we work:** four steps from sign-up to running the whole business in one system.
-- **Previous clients:** client names drift past at different speeds.
 - **Modules board:** one sale flows through CRM, quotations, invoicing, inventory, delivery and
   accounting; visitors can also tap any module to read what it does.
 - **Contact:** a call to action to email the team.
+
+A second page, **Odoo ERP** (`/odoo-erp`), covers Accentuate's Odoo services: what Odoo is,
+applications, implementation phases, services, process, industries and an FAQ. It was converted
+from the Accentuate Homepage Redesign design canvas and uses that design's look (Manrope + Inter).
 
 It supports light and dark mode, works at phone width, and respects the reduced-motion setting
 (the mascot still moves as you scroll, without the bouncing).
@@ -29,7 +32,9 @@ It supports light and dark mode, works at phone width, and respects the reduced-
 
 ```
 public/
-  index.html   page markup
+  index.html   home page markup
+  odoo-erp.html  Odoo ERP page (self-contained: its styles are inline)
+  logo.png     Accentuate logo (used on the Odoo ERP page)
   styles.css   all styles (light and dark mode)
   main.js      scroll animations and the clickable modules board
   favicon.svg
@@ -61,12 +66,12 @@ vercel --prod # production
 
 ## Editing content
 
-- Client names: `names` array near the top of the clients section in `main.js`.
 - Module descriptions: `flow` and `about` in `main.js`.
 - Colours: the CSS variables at the top of `styles.css` (`--accent`, `--ink`, `--bg`, `--band`).
 
 ## Still to do before launch
 
-- Replace client names with the real logo files (put them in `public/logos/`).
+- Odoo ERP page: replace the illustrative hero panel, the team photo and the Odoo Silver Partner
+  logo placeholders with real images.
 - Swap the placeholder "A" badge for Accentuate's real logo.
 - Confirm brand colours and the module descriptions with Accentuate.

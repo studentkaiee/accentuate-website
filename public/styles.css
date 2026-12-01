@@ -13,6 +13,11 @@ a{color:inherit}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
 .logo{display:flex;align-items:center;gap:10px;font:700 24px 'Space Grotesk',sans-serif;text-decoration:none}
 .logo b{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--accent);color:#fff;font-size:21px}
+.nav{display:flex;align-items:center;gap:clamp(14px,2.5vw,28px)}
+.nav>a{white-space:nowrap}
+.nav>a:not(.btn){display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}
+@media(max-width:420px){.logo{font-size:20px}.nav .btn{padding:10px 16px}}
+.nav>a:not(.btn):hover{color:var(--accent)}
 .pin{position:relative}
 .stage{position:sticky;top:0;height:min(100svh,900px);overflow:hidden}
 #hero{height:calc(min(100svh,900px) + 1500px)}
@@ -40,13 +45,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .steps li:last-child p{color:#fff}
 @keyframes rise{from{opacity:0;transform:translateY(50px)}to{opacity:1;transform:none}}
 @supports (animation-timeline:view()){.steps li{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
-#clients{height:calc(min(100svh,900px) + 1600px);border-top:2px solid var(--rule)}
-#field{list-style:none;margin:0;padding:0}
-#field li{position:absolute;white-space:nowrap;font:600 clamp(15px,1.9vw,26px) 'Space Grotesk',sans-serif;color:var(--muted)}
-.center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:20;text-align:center;padding:22px 30px;border-radius:28px;background:color-mix(in srgb,var(--bg) 86%,transparent);width:min(88%,720px)}
-.center h2{font-size:clamp(36px,5.6vw,84px);line-height:1}
-.center p{margin:10px 0 0;font-size:15px;color:var(--soft)}
-#modules{height:calc(min(100svh,900px) + 1400px);background:var(--band);color:#F3F6FB}
+#modules{height:calc(min(100svh,900px) + 1400px);background:var(--band);color:#F3F6FB;border-top:2px solid var(--rule)}
 #modules .stage{display:flex;align-items:center}
 .board{width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
 .story{display:flex;flex-direction:column;gap:20px}

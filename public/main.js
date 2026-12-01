@@ -55,31 +55,6 @@ function hero(p) {
   cue.style.opacity = (1 - seg(0.02, 0.15)).toFixed(3);
 }
 
-/* ---------- clients: names drift up at different speeds and wrap round ---------- */
-const names = ['Song Fa Bak Kut Teh', 'Song Fish Dealer', 'Sol Luminaire', 'World Farm & Hua Hng', 'A&W (Awesome 1)', 'Joey Yap', 'Petrolimex Singapore'];
-const field = [[30, 8, 1], [10, 22, 0.5], [76, 20, 0.8], [88, 40, 0.4], [20, 42, 0.7], [8, 60, 0.9], [92, 66, 1], [70, 82, 0.6], [16, 88, 0.3], [52, 96, 0.9], [28, 112, 0.8], [62, 118, 0.35], [6, 126, 0.6], [94, 134, 0.75]];
-const fieldEl = $('field');
-const items = field.map((f, i) => {
-  const li = document.createElement('li');
-  li.textContent = names[i % names.length];
-  li.style.left = f[0] + '%';
-  li.style.zIndex = Math.round(f[2] * 10);
-  if (i >= names.length) li.setAttribute('aria-hidden', 'true');
-  fieldEl.appendChild(li);
-  return { li, f, tilt: ((i * 37) % 13) - 6 };
-});
-function clients(q) {
-  items.forEach(({ li, f, tilt }) => {
-    const depth = f[2];
-    let y = f[1] - q * 260 * (0.6 + 1.2 * depth);
-    y = ((y + 35) % 150 + 150) % 150 - 35;
-    const near = Math.abs(f[0] - 50) < 24 && Math.abs(y - 50) < 15;
-    li.style.top = y.toFixed(2) + '%';
-    li.style.opacity = near ? 0.1 : (0.35 + 0.65 * depth).toFixed(3);
-    li.style.transform = 'translate(-50%,-50%) scale(' + (0.7 + 0.6 * depth).toFixed(3) + ') rotate(' + tilt + 'deg)';
-  });
-}
-
 /* ---------- modules: one sale flows through, or tap a tile ---------- */
 const grid = ['CRM', 'Quotations', 'Invoicing', 'POS', 'Inventory', 'Accounting', 'Purchasing', 'Warehousing', 'Delivery Orders'];
 const flow = [
@@ -137,12 +112,11 @@ function modules(m) {
 }
 
 /* ---------- scroll loop ---------- */
-const heroSec = $('hero'), clientSec = $('clients'), modSec = $('modules');
+const heroSec = $('hero'), modSec = $('modules');
 let ticking = false;
 function update() {
   ticking = false;
   hero(progress(heroSec));
-  clients(reduce ? 0 : progress(clientSec));
   modules(reduce ? 1 : progress(modSec));
 }
 function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }

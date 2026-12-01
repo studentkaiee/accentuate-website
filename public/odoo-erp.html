@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Odoo ERP Singapore | Accentuate</title>
+<meta name="description" content="Odoo ERP in Singapore from an Odoo Silver Partner: implementation, customisation, integration, migration, hosting and support for SMEs.">
+<meta property="og:title" content="Odoo ERP Singapore | Accentuate">
+<meta property="og:description" content="One affordable platform for sales, accounting, inventory and purchasing, implemented by a Singapore-based team.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1B33">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#F6F7F9}
+a{color:#0B1B33;text-decoration:none}a:hover{color:#1D4ED8}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] .faq-plus{transform:rotate(45deg)}
+.nav-item{position:relative}
+.nav-trigger{display:flex;align-items:center;gap:6px;padding:12px 0;background:none;border:0;font:inherit;font-weight:500;color:#0B1B33;cursor:pointer}
+.nav-trigger:hover{color:#1D4ED8}
+.nav-menu{display:none;position:absolute;top:100%;left:-12px;min-width:250px;background:#FFFFFF;border:1px solid #E3E7EE;border-radius:14px;box-shadow:0 24px 48px -24px rgba(11,27,51,0.4);padding:8px;z-index:30}
+.nav-item:hover .nav-menu,.nav-item:focus-within .nav-menu{display:flex;flex-direction:column}
+.nav-menu a{padding:10px 12px;border-radius:8px;font-size:14px;color:#0B1B33}
+.nav-menu a:hover{background:#F2F5FA;color:#1D4ED8}
+.nav-menu .nav-overview{font-weight:600;border-bottom:1px solid #E3E7EE;border-radius:8px 8px 0 0;margin-bottom:4px}
+</style>
+<style>
+html{scroll-behavior:smooth}
+*{box-sizing:border-box}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D4ED8;outline-offset:3px}
+@media(max-width:640px){h1{font-size:38px!important}h2{font-size:32px!important}section>div{padding-top:64px!important;padding-bottom:64px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #0B1B33; background: #F6F7F9; font-size: 16px; line-height: 1.55">
+
+<!-- Utility bar -->
+<div style="background: #0B1B33; color: #C9D3E3; font-size: 13px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 24px; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: center">
+<span>Singapore team · 5 Harper Rd, #04-01A, Singapore 369673</span>
+<span style="display: flex; flex-wrap: wrap; gap: 20px">
+<a href="mailto:askme@accentuate.com.sg" style="color: #FFFFFF">askme@accentuate.com.sg</a>
+<a href="#demo" style="color: #8FB0FF">Go Digital &amp; EDG support →</a>
+</span>
+</div>
+</div>
+
+<!-- Nav -->
+<header style="background: #FFFFFF; border-bottom: 1px solid #E3E7EE; position: relative; z-index: 20">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="/" aria-label="Accentuate Pte Ltd home" style="display: flex; align-items: center">
+<img src="/logo.png" alt="Accentuate Pte Ltd" style="height: 48px; width: auto; display: block">
+</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 30px; font-size: 15px; align-items: center">
+<a href="/" class="nav-trigger">Home</a>
+<div class="nav-item">
+<button type="button" class="nav-trigger" aria-haspopup="true" style="color: #1D4ED8">Odoo ERP <span aria-hidden="true" style="font-size: 10px">▾</span></button>
+<div class="nav-menu">
+<a href="#top" class="nav-overview">Odoo ERP Overview</a>
+<a href="#platform"><span style="font-weight: 600; color: #5B6880">/01</span> · What Is Odoo</a>
+<a href="#apps"><span style="font-weight: 600; color: #5B6880">/04</span> · Odoo Applications</a>
+<a href="#services"><span style="font-weight: 600; color: #5B6880">/06</span> · Odoo Services</a>
+<a href="#process"><span style="font-weight: 600; color: #5B6880">/08</span> · Implementation Process</a>
+<a href="#industries"><span style="font-weight: 600; color: #5B6880">/09</span> · Industries</a>
+<a href="#faq"><span style="font-weight: 600; color: #5B6880">/10</span> · FAQ</a>
+</div>
+</div>
+<a href="#contact" class="nav-trigger">Contact</a>
+</nav>
+<div style="display: flex; gap: 12px; align-items: center">
+<a href="#demo" style="padding: 12px 20px; border-radius: 10px; background: #1D4ED8; color: #FFFFFF; font-weight: 600; font-size: 15px">Book a demo</a>
+</div>
+</div>
+</header>
+
+<!-- 1 Hero -->
+<section id="top" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 24px 96px">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #5B6880; margin-bottom: 48px; display: flex; flex-wrap: wrap; gap: 8px">
+<a href="/" style="color: #5B6880">Home</a><span aria-hidden="true">/</span><span>Odoo ERP</span><span aria-hidden="true">/</span><span style="color: #0B1B33; font-weight: 500">Odoo ERP Singapore</span>
+</nav>
+<div style="display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
+<div style="flex: 3 1 520px; min-width: 0">
+<p style="margin: 0 0 20px; display: inline-flex; padding: 6px 14px; border-radius: 999px; background: #EEF3FF; color: #1D4ED8; font-weight: 600; font-size: 13px; letter-spacing: 0.06em">ODOO ERP SINGAPORE</p>
+<h1 style="margin: 0 0 24px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 54px; line-height: 1.06; letter-spacing: -0.035em">Odoo ERP Singapore: One Affordable Platform for Your Business</h1>
+<p style="margin: 0 0 36px; font-size: 19px; color: #46546B; max-width: 600px">Bring sales, accounting, inventory, purchasing and other daily operations together in one connected Odoo ERP system. As a Singapore-based Odoo Silver Partner, we help businesses plan, implement, customise and support Odoo according to the way they work.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#demo" style="padding: 16px 26px; border-radius: 12px; background: #1D4ED8; color: #FFFFFF; font-weight: 600">Request an Odoo Demo →</a>
+<a href="#demo" style="padding: 16px 26px; border-radius: 12px; border: 1px solid #C9D1DE; color: #0B1B33; font-weight: 600">Talk to an Odoo Expert</a>
+</div>
+<p style="margin: 28px 0 0; font-size: 14px; color: #5B6880">Odoo Silver Partner · Singapore-Based Team · Implementation · Customisation · Ongoing Support</p>
+</div>
+
+<!-- Hero visual: Odoo interface composition -->
+<div style="flex: 2 1 400px; min-width: 0">
+<div role="img" aria-label="Odoo ERP system connecting sales, inventory, purchasing and accounting" style="border-radius: 20px; background: #0B1B33; padding: 22px; box-shadow: 0 30px 60px -30px rgba(11,27,51,0.45)">
+<div style="display: flex; gap: 6px; margin-bottom: 18px">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #3A4A66"></span>
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #3A4A66"></span>
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #3A4A66"></span>
+</div>
+<p style="margin: 0 0 14px; color: #9FB0CC; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase">Sales order S00482</p>
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-radius: 12px; background: #13284A; color: #FFFFFF"><span>Quotation accepted</span><span style="font-size: 12px; color: #9FB0CC">Sales</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-radius: 12px; background: #13284A; color: #FFFFFF"><span>Stock reserved · PO raised</span><span style="font-size: 12px; color: #9FB0CC">Inventory · Purchase</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-radius: 12px; background: #13284A; color: #FFFFFF"><span>Delivery order prepared</span><span style="font-size: 12px; color: #9FB0CC">Warehouse</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-radius: 12px; background: #FFFFFF; color: #0B1B33"><span style="font-weight: 600">Invoice posted · paid</span><span style="font-size: 12px; font-weight: 600; color: #127A4A">Accounting</span></div>
+</div>
+<p style="margin: 16px 0 0; color: #9FB0CC; font-size: 13px">Illustrative view. Replace with a real Odoo screenshot before launch.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 2 What is Odoo -->
+<section id="platform" style="background: #F6F7F9; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/01 · The platform</p>
+<h2 style="margin: 0 0 20px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em">What Is Odoo ERP?</h2>
+<p style="margin: 0 0 16px; color: #46546B; font-size: 17px">Odoo is an integrated business management platform that connects different parts of your company in one system. It includes applications for CRM, sales, accounting, purchasing, inventory, manufacturing, projects, field service, point of sale, eCommerce and customer support.</p>
+<p style="margin: 0 0 16px; color: #46546B; font-size: 17px">Instead of maintaining separate software and spreadsheets for each department, your team can work with the same customer, product, order and financial information.</p>
+<p style="margin: 0 0 28px; color: #46546B; font-size: 17px">Odoo is modular, which means you do not have to implement everything immediately. A Singapore SME may begin with sales, purchasing, inventory and accounting, then introduce other applications as the business grows.</p>
+<div style="padding: 24px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE">
+<h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 19px">Is Odoo an ERP system?</h3>
+<p style="margin: 0; color: #46546B">Yes. Odoo is an ERP system, but its modular structure allows businesses to start with selected applications instead of introducing every function at the same time.</p>
+</div>
+</div>
+<div style="flex: 1 1 400px; min-width: 0">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px">
+<div style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><span aria-hidden="true" style="flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; background: #1D4ED8"></span><span style="font-weight: 600">CRM and Sales</span></div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><span aria-hidden="true" style="flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; background: #0F766E"></span><span style="font-weight: 600">Accounting</span></div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><span aria-hidden="true" style="flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; background: #7C2D12"></span><span style="font-weight: 600">Purchase</span></div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><span aria-hidden="true" style="flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; background: #C2410C"></span><span style="font-weight: 600">Inventory</span></div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><span aria-hidden="true" style="flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; background: #334155"></span><span style="font-weight: 600">Manufacturing</span></div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 20px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><span aria-hidden="true" style="flex: 0 0 auto; width: 44px; height: 44px; border-radius: 12px; background: #B45309"></span><span style="font-weight: 600">Point of Sale</span></div>
+</div>
+<p style="margin: 16px 0 0; text-align: center; font-size: 14px; font-weight: 600; color: #5B6880">Connected in one platform</p>
+</div>
+</div>
+</section>
+
+<!-- 3 Common problems -->
+<section style="background: #FFFFFF; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/02 · Does this sound familiar?</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; max-width: 620px">Common Business Problems Odoo Can Help Solve</h2>
+<p style="margin: 0; color: #46546B; max-width: 460px">Businesses usually start exploring an ERP system when spreadsheets and separate software can no longer keep up with their operations. The problems may appear small at first, but they become more difficult to manage as transaction volumes, products and departments grow.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<article style="padding: 28px; border-radius: 16px; background: #F6F7F9; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="10" height="10" rx="2"></rect><rect x="10" y="10" width="10" height="10" rx="2"></rect></svg><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 19px">Repeated Manual Data Entry</h3><p style="margin: 0; color: #46546B; font-size: 15px">Your team enters the same customer, product or order information into several systems.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #F6F7F9; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="1.6" aria-hidden="true"><path d="M3 7h7l2 2h9v10H3z"></path></svg><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 19px">Information Spread Across Different Systems</h3><p style="margin: 0; color: #46546B; font-size: 15px">Important details are stored across spreadsheets, emails, messages and different applications.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #F6F7F9; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="1.6" aria-hidden="true"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 19px">Unclear Stock Availability</h3><p style="margin: 0; color: #46546B; font-size: 15px">Sales and warehouse teams do not always have the same view of available or incoming stock.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #F6F7F9; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="1.6" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"></path></svg><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 19px">Slow Management Reporting</h3><p style="margin: 0; color: #46546B; font-size: 15px">Management reports depend on someone manually collecting, checking and combining information.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #F6F7F9; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 19px">Delayed Approval Processes</h3><p style="margin: 0; color: #46546B; font-size: 15px">Quotations, purchases and other requests are delayed because the approval process is unclear.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #F6F7F9; display: flex; flex-direction: column; gap: 10px"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="1.6" aria-hidden="true"><path d="M9 7H5a2 2 0 00-2 2v6a2 2 0 002 2h4M15 7h4a2 2 0 012 2v6a2 2 0 01-2 2h-4"></path></svg><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 19px">Disconnected Sales and Accounting Records</h3><p style="margin: 0; color: #46546B; font-size: 15px">Sales, inventory and accounting platforms operate separately, creating more manual work and possible errors.</p></article>
+</div>
+<p style="margin: 32px 0 0; font-size: 18px; font-weight: 500; max-width: 760px">An Odoo ERP implementation can connect these processes, reduce repeated work and provide management with a clearer view of the business.</p>
+</div>
+</section>
+
+<!-- 4 Workflow -->
+<section style="background: #F6F7F9; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/03 · From enquiry to payment</p>
+<h2 style="margin: 0 0 16px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; max-width: 720px">How Odoo Connects Your Business Operations</h2>
+<p style="margin: 0 0 48px; color: #46546B; font-size: 17px; max-width: 680px">In Odoo, information can move from one department to another without recreating the same transaction at every stage.</p>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px">
+<li style="padding: 20px 16px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">01</span><span style="font-weight: 600">Customer Enquiry</span></li>
+<li style="padding: 20px 16px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">02</span><span style="font-weight: 600">Quotation</span></li>
+<li style="padding: 20px 16px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">03</span><span style="font-weight: 600">Sales Order</span></li>
+<li style="padding: 20px 16px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">04</span><span style="font-weight: 600">Purchase or Stock Fulfilment</span></li>
+<li style="padding: 20px 16px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">05</span><span style="font-weight: 600">Delivery</span></li>
+<li style="padding: 20px 16px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">06</span><span style="font-weight: 600">Invoice</span></li>
+<li style="padding: 20px 16px; border-radius: 14px; background: #0B1B33; color: #FFFFFF; display: flex; flex-direction: column; gap: 10px"><span style="font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #8FB0FF">07</span><span style="font-weight: 600">Payment</span></li>
+</ol>
+<div style="margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px 48px; color: #46546B">
+<p style="margin: 0">For example, when a customer accepts a quotation, it can be converted into a sales order. The warehouse can prepare the delivery, while the finance team creates the invoice using information from the same transaction.</p>
+<p style="margin: 0">The exact workflow can be configured according to your products, approval requirements, warehouses and accounting processes.</p>
+</div>
+</div>
+</section>
+
+<!-- 5 Applications -->
+<section id="apps" style="background: #FFFFFF; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/04 · One connected business platform</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; max-width: 620px">Odoo Applications for Different Business Functions</h2>
+<p style="margin: 0; color: #46546B; max-width: 440px">Odoo provides applications for different parts of your business. Because they work together, information can move between departments more smoothly.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px">
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">CRM and Sales</h3><p style="margin: 0; font-size: 15px; color: #46546B">Manage leads, customer activities, quotations, pricing, sales orders and follow-ups.</p></a>
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Accounting and Finance</h3><p style="margin: 0; font-size: 15px; color: #46546B">Handle invoicing, payments, expenses, bank reconciliation and financial reporting.</p></a>
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Purchase and Inventory</h3><p style="margin: 0; font-size: 15px; color: #46546B">Manage suppliers, purchase orders, warehouses, stock levels, deliveries and returns.</p></a>
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Manufacturing and Quality</h3><p style="margin: 0; font-size: 15px; color: #46546B">Plan production, manage materials, work orders, quality checks and manufacturing costs.</p></a>
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Point of Sale and eCommerce</h3><p style="margin: 0; font-size: 15px; color: #46546B">Connect physical outlets and online orders with products, customers, payments and stock.</p></a>
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Projects and Field Service</h3><p style="margin: 0; font-size: 15px; color: #46546B">Plan projects, assign work, record timesheets and manage onsite service activities.</p></a>
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Helpdesk and Customer Support</h3><p style="margin: 0; font-size: 15px; color: #46546B">Organise customer requests, assign tickets and maintain a clearer service history.</p></a>
+<a href="#apps" style="display: block; padding: 26px; border-radius: 16px; background: #F6F7F9"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Employees and HR</h3><p style="margin: 0; font-size: 15px; color: #46546B">Manage employee information, leave, attendance, recruitment and appraisals.</p></a>
+</div>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: center; justify-content: space-between">
+<div style="flex: 1 1 520px; min-width: 0; color: #46546B">
+<p style="margin: 0 0 10px">Because the applications share the same platform, information entered in one area can support the next part of the process. This reduces the need to maintain separate customer, product and transaction records.</p>
+<p style="margin: 0; font-weight: 600; color: #0B1B33">Not sure which applications you need? Tell us how your business currently works, and we will help you identify the right starting point.</p>
+</div>
+<a href="#apps" style="padding: 14px 22px; border-radius: 12px; border: 1px solid #C9D1DE; font-weight: 600">Explore Odoo Applications</a>
+</div>
+</div>
+</section>
+
+<!-- 6 Right pace -->
+<section style="background: #F6F7F9; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px 80px; align-items: center">
+<div style="flex: 1 1 420px; min-width: 0">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/05 · Start with what matters</p>
+<h2 style="margin: 0 0 20px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em">Start Your Odoo ERP Implementation at the Right Pace</h2>
+<p style="margin: 0 0 16px; color: #46546B; font-size: 17px">An ERP project does not always need to cover every department from the beginning. We normally recommend starting with the processes creating the greatest operational difficulty.</p>
+<p style="margin: 0; color: #46546B; font-size: 17px">For example, a trading company may begin with CRM, sales, purchasing and inventory. Accounting, eCommerce, service management or additional companies can be introduced later.</p>
+</div>
+<ol style="flex: 1 1 420px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
+<li style="padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border-left: 4px solid #1D4ED8"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 19px">Phase 1 · Build the Foundation</h3><p style="margin: 0; color: #46546B">Customer, product, sales, purchasing and inventory processes.</p></li>
+<li style="padding: 24px 28px; border-radius: 16px; background: #FFFFFF; border-left: 4px solid #1D4ED8"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 19px">Phase 2 · Connect the Business</h3><p style="margin: 0; color: #46546B">Accounting, eCommerce, payments and external-system integrations.</p></li>
+<li style="padding: 24px 28px; border-radius: 16px; background: #0B1B33; color: #FFFFFF"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 19px">Phase 3 · Expand and Improve</h3><p style="margin: 0; color: #C9D3E3">Manufacturing, field service, multiple companies and advanced reporting.</p></li>
+</ol>
+</div>
+</section>
+
+<!-- 7 Services -->
+<section id="services" style="background: #FFFFFF; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/06 · How we can help</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; max-width: 620px">Odoo ERP Services in Singapore</h2>
+<p style="margin: 0; color: #46546B; max-width: 440px">Choosing the software is only one part of an ERP project. The way it is planned, configured and introduced to your team makes a significant difference.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px">
+<a href="#services" style="flex: 1 1 320px; max-width: 386px; display: flex; flex-direction: column; gap: 10px; padding: 30px; border-radius: 18px; background: #F6F7F9"><span style="font-family: Manrope, sans-serif; font-weight: 700; color: #1D4ED8">01</span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 20px">Odoo Implementation</h3><p style="margin: 0; font-size: 15px; color: #46546B">Plan and configure Odoo based on your business processes, users and operational priorities.</p><span style="margin-top: auto; color: #1D4ED8; font-weight: 600; font-size: 15px">Odoo Implementation Services →</span></a>
+<a href="#services" style="flex: 1 1 320px; max-width: 386px; display: flex; flex-direction: column; gap: 10px; padding: 30px; border-radius: 18px; background: #F6F7F9"><span style="font-family: Manrope, sans-serif; font-weight: 700; color: #1D4ED8">02</span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 20px">Odoo Customisation</h3><p style="margin: 0; font-size: 15px; color: #46546B">Develop business-specific workflows, approvals, forms and reports when standard functions are insufficient.</p><span style="margin-top: auto; color: #1D4ED8; font-weight: 600; font-size: 15px">Odoo Customisation Services →</span></a>
+<a href="#services" style="flex: 1 1 320px; max-width: 386px; display: flex; flex-direction: column; gap: 10px; padding: 30px; border-radius: 18px; background: #F6F7F9"><span style="font-family: Manrope, sans-serif; font-weight: 700; color: #1D4ED8">03</span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 20px">Odoo Integration and Automation</h3><p style="margin: 0; font-size: 15px; color: #46546B">Connect Odoo with accounting software, eCommerce platforms, payment providers and other business systems.</p><span style="margin-top: auto; color: #1D4ED8; font-weight: 600; font-size: 15px">Odoo Integration and Automation →</span></a>
+<a href="#services" style="flex: 1 1 320px; max-width: 386px; display: flex; flex-direction: column; gap: 10px; padding: 30px; border-radius: 18px; background: #F6F7F9"><span style="font-family: Manrope, sans-serif; font-weight: 700; color: #1D4ED8">04</span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 20px">Odoo Migration and Upgrade</h3><p style="margin: 0; font-size: 15px; color: #46546B">Move from an older Odoo version or another system with proper data preparation and testing.</p><span style="margin-top: auto; color: #1D4ED8; font-weight: 600; font-size: 15px">Odoo Migration and Upgrade Services →</span></a>
+<a href="#services" style="flex: 1 1 320px; max-width: 386px; display: flex; flex-direction: column; gap: 10px; padding: 30px; border-radius: 18px; background: #F6F7F9"><span style="font-family: Manrope, sans-serif; font-weight: 700; color: #1D4ED8">05</span><h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 20px">Odoo Hosting and Support</h3><p style="margin: 0; font-size: 15px; color: #46546B">Select a suitable deployment option and receive assistance after the system goes live.</p><span style="margin-top: auto; color: #1D4ED8; font-weight: 600; font-size: 15px">Odoo Hosting and Support →</span></a>
+</div>
+</div>
+</section>
+
+<!-- 8 Why Accentuate -->
+<section id="why" style="background: #F6F7F9; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: flex-start">
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div role="img" aria-label="Accentuate team in an Odoo project workshop" style="min-height: 380px; border-radius: 20px; background: #DCE5F5; display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: #46546B; font-size: 14px">[Photo: Accentuate team or project workshop]</div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 18px 20px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE"><span style="flex: 0 0 auto; padding: 8px 12px; border-radius: 10px; background: #F2F5FA; font-size: 12px; font-weight: 600; color: #5B6880">[ODOO SILVER PARTNER LOGO]</span><span style="font-size: 14px; color: #46546B">Official Odoo Silver Partner</span></div>
+</div>
+<div style="flex: 1.4 1 480px; min-width: 0">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/07 · Your local Odoo partner</p>
+<h2 style="margin: 0 0 20px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em">Why Choose Accentuate as Your Odoo Partner in Singapore?</h2>
+<p style="margin: 0 0 32px; color: #46546B; font-size: 17px">ERP implementation requires more than software installation. Your implementation partner needs to understand your processes, identify realistic improvements and guide your users through the change.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="padding: 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 17px">Official Odoo Silver Partner</h3><p style="margin: 0; font-size: 15px; color: #46546B">Receive guidance and implementation support from an official Odoo partner.</p></div>
+<div style="padding: 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 17px">Singapore-Based Project Team</h3><p style="margin: 0; font-size: 15px; color: #46546B">Work with a local team that understands Singapore business practices and regional operations.</p></div>
+<div style="padding: 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 17px">Business and Technical Experience</h3><p style="margin: 0; font-size: 15px; color: #46546B">We connect system decisions to the daily work carried out by sales, operations, warehouse, finance and management teams.</p></div>
+<div style="padding: 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 17px">Custom Development Capability</h3><p style="margin: 0; font-size: 15px; color: #46546B">Our team can develop approved workflows, forms, reports and modules when standard functions are insufficient.</p></div>
+<div style="padding: 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 17px">Integration and Automation Experience</h3><p style="margin: 0; font-size: 15px; color: #46546B">We support connections between Odoo and accounting, eCommerce, payment and other business platforms.</p></div>
+<div style="padding: 22px; border-radius: 14px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-size: 17px">Post-Go-Live Support</h3><p style="margin: 0; font-size: 15px; color: #46546B">We continue helping users resolve issues and improve the system as requirements change.</p></div>
+</div>
+<p style="margin: 28px 0 0; padding: 22px 24px; border-radius: 14px; background: #0B1B33; color: #C9D3E3; font-size: 15px"><strong style="color: #FFFFFF">Our experience: </strong>Our team has worked on Odoo projects involving multi-warehouse inventory, product expiry and traceability, manufacturing, automotive operations, retail and eCommerce, field service, multi-company processes and integrations with external accounting and business systems.</p>
+</div>
+</div>
+</section>
+
+<!-- 9 Process -->
+<section id="process" style="background: #FFFFFF; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/08 · Our implementation approach</p>
+<h2 style="margin: 0 0 48px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; max-width: 720px">Our Odoo Implementation Process</h2>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px">
+<li style="padding: 24px; border-top: 3px solid #1D4ED8; background: #F6F7F9; border-radius: 0 0 14px 14px"><p style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">01</p><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Understand Your Business</h3><p style="margin: 0; font-size: 15px; color: #46546B">We review your current processes, challenges, systems and project objectives.</p></li>
+<li style="padding: 24px; border-top: 3px solid #1D4ED8; background: #F6F7F9; border-radius: 0 0 14px 14px"><p style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">02</p><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Plan the Solution</h3><p style="margin: 0; font-size: 15px; color: #46546B">We recommend the applications, workflows, project scope and implementation schedule.</p></li>
+<li style="padding: 24px; border-top: 3px solid #1D4ED8; background: #F6F7F9; border-radius: 0 0 14px 14px"><p style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">03</p><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Configure and Develop</h3><p style="margin: 0; font-size: 15px; color: #46546B">Our team configures Odoo and completes the approved customisation, integration and data migration.</p></li>
+<li style="padding: 24px; border-top: 3px solid #1D4ED8; background: #F6F7F9; border-radius: 0 0 14px 14px"><p style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">04</p><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Test and Train Together</h3><p style="margin: 0; font-size: 15px; color: #46546B">Your key users test the system while we provide training and address the issues identified.</p></li>
+<li style="padding: 24px; border-top: 3px solid #1D4ED8; background: #F6F7F9; border-radius: 0 0 14px 14px"><p style="margin: 0 0 6px; font-family: Manrope, sans-serif; font-weight: 800; font-size: 22px; color: #1D4ED8">05</p><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 18px">Go Live and Support</h3><p style="margin: 0; font-size: 15px; color: #46546B">We help your team move into the live environment and provide support during the stabilisation period and beyond.</p></li>
+</ol>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 20px 48px; align-items: center; justify-content: space-between">
+<p style="margin: 0; flex: 1 1 520px; font-size: 15px; color: #5B6880">The actual project schedule depends on the applications, number of companies, data condition, customisation, integration and availability of key users.</p>
+<a href="#services" style="padding: 14px 22px; border-radius: 12px; border: 1px solid #C9D1DE; font-weight: 600">View Our Odoo Implementation Approach</a>
+</div>
+</div>
+</section>
+
+<!-- 10 Industries -->
+<section id="industries" style="background: #F6F7F9; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/09 · Who we work with</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; max-width: 620px">Odoo ERP Solutions for Different Industries</h2>
+<p style="margin: 0; color: #46546B; max-width: 440px">Every industry operates differently. We use our experience to ask the right questions and understand your requirements more quickly.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<article style="padding: 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 19px">Trading and Distribution</h3><p style="margin: 0; font-size: 15px; color: #46546B">Connect quotations, purchasing, warehouses, deliveries, returns and finance.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 19px">Manufacturing</h3><p style="margin: 0; font-size: 15px; color: #46546B">Manage materials, production planning, work orders, quality checks and manufacturing costs.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 19px">Retail and eCommerce</h3><p style="margin: 0; font-size: 15px; color: #46546B">Bring together outlets, online orders, customer information, payments and inventory.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 19px">Food and Beverage</h3><p style="margin: 0; font-size: 15px; color: #46546B">Improve purchasing, central operations, stock traceability, outlet ordering and cost control.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 19px">Automotive</h3><p style="margin: 0; font-size: 15px; color: #46546B">Support vehicle sales, customer follow-up, workshops, parts, warranties and service reminders.</p></article>
+<article style="padding: 28px; border-radius: 16px; background: #FFFFFF; border: 1px solid #E3E7EE"><h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 19px">Professional Services</h3><p style="margin: 0; font-size: 15px; color: #46546B">Connect CRM, quotations, projects, timesheets, expenses, billing and project profitability.</p></article>
+</div>
+<div style="margin-top: 32px"><a href="#industries" style="display: inline-block; padding: 14px 22px; border-radius: 12px; border: 1px solid #C9D1DE; background: #FFFFFF; font-weight: 600">Explore Industry Solutions</a></div>
+</div>
+</section>
+
+<!-- 11 FAQ -->
+<section id="faq" style="background: #FFFFFF; border-top: 1px solid #E3E7EE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 48px 80px">
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">/10 · Common questions</p>
+<h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em">Frequently Asked Questions About Odoo ERP</h2>
+</div>
+<div style="flex: 2 1 560px; min-width: 0; display: flex; flex-direction: column">
+<details open="" style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">What is Odoo ERP?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Odoo is an integrated business management platform covering areas such as CRM, sales, purchasing, inventory, accounting, manufacturing, projects, service and eCommerce. Its applications share information within one connected system.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Is Odoo suitable for Singapore SMEs?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes. Odoo is modular, so a smaller business can begin with selected applications and introduce additional functions as its operations grow. The recommended setup should still be based on the company's actual workflow and requirements.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">How is Odoo different from accounting software?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Accounting software mainly focuses on financial records and reporting. Odoo can connect accounting with sales, purchasing, inventory, projects, manufacturing and other operational areas.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Can Odoo support Singapore accounting and GST?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Odoo can support accounting, invoicing and tax configuration, but the final setup should be reviewed against the company's accounting policies, reporting needs and applicable Singapore requirements.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Can Odoo be customised?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes. Odoo can be configured and customised for business-specific workflows, approvals, reports and integrations. We first check whether the standard system can meet the requirement before recommending development.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Can Odoo integrate with our current systems?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes, subject to the integration options provided by the external platform. Connections may be developed using APIs, webhooks or automation tools such as n8n.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">How long does an Odoo implementation take?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">A focused implementation may take several weeks. A larger project involving multiple departments, customisation, integration or multiple companies may take several months.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">How much does Odoo ERP cost?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">The total cost depends on the number of users, hosting, implementation scope, data migration, customisation, integration and support requirements. A quotation should be prepared after reviewing the business requirements.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Can our existing data be migrated?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes. Depending on the agreed scope, customers, suppliers, products, opening balances, stock and outstanding transactions can be prepared for migration. The source data should be reviewed and cleaned before migration.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Does Accentuate provide support after go-live?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes. Accentuate provides go-live assistance, stabilisation support and ongoing support arrangements based on the agreed business requirements.</p></details>
+</div>
+</div>
+</section>
+
+<!-- 13 Final CTA -->
+<section id="demo" style="background: #0B1B33; color: #FFFFFF">
+<div style="max-width: 900px; margin: 0 auto; padding: 96px 24px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 18px">
+<h2 style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #8FB0FF">Discuss Your Odoo ERP Requirements</h2>
+<p style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 48px; line-height: 1.08; letter-spacing: -0.035em">Tell Us What Is Giving You a Headache</p>
+<p style="margin: 0; font-size: 18px; color: #C9D3E3; max-width: 680px">You do not need to know which Odoo application or service you need. Tell us what is taking too much time, where information keeps getting lost or which part of your process is not working well.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 10px">
+<a href="#demo" style="padding: 16px 26px; border-radius: 12px; background: #FFFFFF; color: #0B1B33; font-weight: 600">Let's Talk About Your Business →</a>
+<a href="#demo" style="padding: 16px 26px; border-radius: 12px; border: 1px solid #FFFFFF; color: #FFFFFF; font-weight: 600">Request an Odoo Demo</a>
+</div>
+<p style="margin: 6px 0 0; font-size: 14px; color: #9FB0CC">No hard selling and no complicated technical discussion. Let's start with how your business works.</p>
+</div>
+</section>
+
+<!-- Footer -->
+<footer id="contact" style="background: #0B1B33; color: #C9D3E3; font-size: 15px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 48px; display: flex; flex-wrap: wrap; gap: 32px 64px; align-items: flex-start; justify-content: space-between; border-bottom: 1px solid #22385C">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 14px">
+<div style="align-self: flex-start; padding: 10px 14px; border-radius: 12px; background: #FFFFFF"><img src="/logo.png" alt="Accentuate Pte Ltd" style="height: 40px; width: auto; display: block"></div>
+<p style="margin: 0; max-width: 360px">Levelling the playing field for Singapore SMEs through software.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px 56px">
+<div><p style="margin: 0 0 6px; font-weight: 600; color: #FFFFFF">Visit</p><p style="margin: 0">5 Harper Rd, #04-01A<br>Singapore 369673</p></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0 0 6px; font-weight: 600; color: #FFFFFF">Talk to us</p><a href="mailto:askme@accentuate.com.sg" style="color: #FFFFFF">askme@accentuate.com.sg</a></div>
+<div style="display: flex; flex-direction: column; gap: 4px"><p style="margin: 0 0 6px; font-weight: 600; color: #FFFFFF">Follow</p><a href="https://www.facebook.com/accentuateSG/" style="color: #C9D3E3">Facebook</a><a href="http://linkedin.com/company/accentuatesg" style="color: #C9D3E3">LinkedIn</a><a href="https://www.youtube.com/channel/UCPznpspFbtbju0n_rxiWEAw" style="color: #C9D3E3">YouTube</a></div>
+</div>
+</div>
+<nav aria-label="Footer" style="max-width: 1200px; margin: 0 auto; padding: 48px 24px 40px; display: flex; flex-wrap: wrap; gap: 12px 32px">
+<a href="/" style="color: #C9D3E3">Home</a><a href="#platform" style="color: #C9D3E3">What Is Odoo</a><a href="#apps" style="color: #C9D3E3">Odoo Applications</a><a href="#services" style="color: #C9D3E3">Odoo Services</a><a href="#process" style="color: #C9D3E3">Implementation Process</a><a href="#industries" style="color: #C9D3E3">Industries</a><a href="#faq" style="color: #C9D3E3">FAQ</a>
+</nav>
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px; border-top: 1px solid #22385C; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-size: 13px; color: #9FB0CC">
+<span>© 2026 Accentuate Pte Ltd. Odoo is a trademark of Odoo S.A.</span>
+<span style="display: flex; gap: 20px"><span>Privacy (coming soon)</span><span>Terms (coming soon)</span></span>
+</div>
+</footer>
+
+</div>
+</body>
+</html>

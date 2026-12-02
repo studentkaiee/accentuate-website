@@ -78,8 +78,8 @@ vercel --prod # production
 
 ## Still to do before launch
 
-- Odoo ERP page: replace the illustrative hero panel, the team photo and the Odoo Silver Partner
-  logo placeholders with real images.
+- Odoo ERP page: replace the team photo and the Odoo Silver Partner logo placeholders with real
+  images.
 - Odoo ERP price calculator: confirm the prices in the `PRICE` object at the bottom of
   `odoo-erp.html` (currently placeholders: S$2,000 for up to 3 users, S$150 per extra user,
   S$800 data migration, S$500 hosting set-up, quotation above 50 users).

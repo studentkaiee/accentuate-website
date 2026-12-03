@@ -18,14 +18,8 @@ a{color:#0B1B33;text-decoration:none}a:hover{color:#1D4ED8}
 summary{cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
 details[open] .faq-plus{transform:rotate(45deg)}
-.nav-item{position:relative}
 .nav-trigger{display:flex;align-items:center;gap:6px;padding:12px 0;background:none;border:0;font:inherit;font-weight:500;color:#0B1B33;cursor:pointer}
 .nav-trigger:hover{color:#1D4ED8}
-.nav-menu{display:none;position:absolute;top:100%;left:-12px;min-width:250px;background:#FFFFFF;border:1px solid #E3E7EE;border-radius:14px;box-shadow:0 24px 48px -24px rgba(11,27,51,0.4);padding:8px;z-index:30}
-.nav-item:hover .nav-menu,.nav-item:focus-within .nav-menu{display:flex;flex-direction:column}
-.nav-menu a{padding:10px 12px;border-radius:8px;font-size:14px;color:#0B1B33}
-.nav-menu a:hover{background:#F2F5FA;color:#1D4ED8}
-.nav-menu .nav-overview{font-weight:600;border-bottom:1px solid #E3E7EE;border-radius:8px 8px 0 0;margin-bottom:4px}
 </style>
 <style>
 html{scroll-behavior:smooth}
@@ -57,31 +51,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 </a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 0 30px; font-size: 15px; align-items: center">
 <a href="/" class="nav-trigger">Home</a>
-<div class="nav-item">
-<button type="button" class="nav-trigger" aria-haspopup="true">Odoo ERP <span aria-hidden="true" style="font-size: 10px">▾</span></button>
-<div class="nav-menu">
-<a href="/odoo-erp" class="nav-overview">Odoo ERP Overview</a>
-<a href="/odoo-erp#platform">What Is Odoo</a>
-<a href="/odoo-erp#apps">Odoo Applications</a>
-<a href="/odoo-erp#services">Odoo Services</a>
-<a href="/odoo-erp#process">Implementation Process</a>
-<a href="/odoo-erp#industries">Industries</a>
-<a href="/odoo-erp#pricing">Pricing</a>
-<a href="/odoo-erp#faq">FAQ</a>
-</div>
-</div>
-<div class="nav-item">
-<button type="button" class="nav-trigger" aria-haspopup="true" style="color: #1D4ED8" aria-current="page">Cybersecurity <span aria-hidden="true" style="font-size: 10px">▾</span></button>
-<div class="nav-menu">
-<a href="#top" class="nav-overview">Cybersecurity Overview</a>
-<a href="#products">Our Products</a>
-<a href="#acronis">Acronis Cyber Protect</a>
-<a href="#endpoint">Endpoint Protection</a>
-<a href="#edr">EDR &amp; Threat Response</a>
-<a href="#compare">Compare</a>
-<a href="#assessment">How We Help</a>
-</div>
-</div>
+<a href="/odoo-erp" class="nav-trigger">Odoo ERP</a>
+<a href="#top" class="nav-trigger" aria-current="page" style="color: #1D4ED8">Cybersecurity</a>
 <a href="#contact" class="nav-trigger">Contact</a>
 </nav>
 <div style="display: flex; gap: 12px; align-items: center">

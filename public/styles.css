@@ -8,15 +8,9 @@ a{color:var(--ink);text-decoration:none}a:hover{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 h1,h2,h3{font-family:Manrope,system-ui,sans-serif;margin:0}
 
-/* Shared header dropdowns (same rules as the other pages) */
-.nav-item{position:relative}
+/* Shared header links (same rules as the other pages) */
 .nav-trigger{display:flex;align-items:center;gap:6px;padding:12px 0;background:none;border:0;font:inherit;font-weight:500;color:var(--ink);cursor:pointer}
 .nav-trigger:hover{color:var(--accent)}
-.nav-menu{display:none;position:absolute;top:100%;left:-12px;min-width:250px;background:#FFFFFF;border:1px solid var(--rule);border-radius:14px;box-shadow:0 24px 48px -24px rgba(11,27,51,0.4);padding:8px;z-index:30}
-.nav-item:hover .nav-menu,.nav-item:focus-within .nav-menu{display:flex;flex-direction:column}
-.nav-menu a{padding:10px 12px;border-radius:8px;font-size:14px;color:var(--ink)}
-.nav-menu a:hover{background:#F2F5FA;color:var(--accent)}
-.nav-menu .nav-overview{font-weight:600;border-bottom:1px solid var(--rule);border-radius:8px 8px 0 0;margin-bottom:4px}
 
 /* Layout */
 .wrap{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}

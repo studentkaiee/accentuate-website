@@ -358,9 +358,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 </div>
 
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto">
-<a href="#demo" style="padding: 16px 26px; border-radius: 12px; background: #1D4ED8; color: #FFFFFF; font-weight: 600">Get Your Quote →</a>
+<a id="calc-email" href="mailto:askme@accentuate.com.sg?subject=Odoo%20ERP%20quote%20request" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 12px; background: #1D4ED8; color: #FFFFFF; font-weight: 600"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Email us for a quote</a>
 <a href="#demo" style="padding: 16px 26px; border-radius: 12px; border: 1px solid #3A4A66; color: #FFFFFF; font-weight: 600">Talk to an Odoo Expert</a>
 </div>
+<p style="margin: 0; font-size: 15px; color: #C9D3E3">Email app didn't open? Write to us at <a href="mailto:askme@accentuate.com.sg" style="color: #FFFFFF; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; user-select: all">askme@accentuate.com.sg</a></p>
 <p style="margin: 0; font-size: 13px; color: #9FB0CC">One-off implementation estimate in SGD, before GST. Odoo licence fees are separate. Final price confirmed after a free review of your requirements.</p>
 </form>
 
@@ -487,6 +488,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
   };
   var total = document.getElementById('calc-total');
   var lines = document.getElementById('calc-lines');
+  var email = document.getElementById('calc-email');
   var money = function (n) { return n.toLocaleString('en-SG'); };
   var plural = function (n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); };
   f.querySelectorAll('[data-per-user]').forEach(function (el) { el.textContent = money(PRICE.perUser); });
@@ -507,6 +509,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
     );
     var sum = rows.reduce(function (s, r) { return s + r[1]; }, 0);
     total.textContent = money(sum);
+    // The email button carries this estimate, so the visitor only has to add their details.
+    var body = ['Hi Accentuate,', '', 'I would like a quote for Odoo ERP.', '',
+      'Users: ' + u, 'Companies: ' + c, 'Calculator estimate: S$' + money(sum), '',
+      'Company name:', 'Anything else we need (data migration, hosting, other apps):', '', 'Thank you'].join('\n');
+    email.href = 'mailto:askme@accentuate.com.sg?subject=' + encodeURIComponent('Odoo ERP quote request') + '&body=' + encodeURIComponent(body);
     lines.innerHTML = '';
     rows.forEach(function (r) {
       var li = document.createElement('li');

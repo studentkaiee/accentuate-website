@@ -27,21 +27,6 @@ html{scroll-behavior:smooth}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D4ED8;outline-offset:3px}
 @media(max-width:640px){h1{font-size:38px!important}h2{font-size:32px!important}section>div{padding-top:64px!important;padding-bottom:64px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.calc-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-top:1px solid #22385C}
-.calc-switch{cursor:pointer}
-.calc-switch input{appearance:none;-webkit-appearance:none;flex:0 0 auto;margin:0;width:52px;height:30px;border-radius:999px;background:#22385C;position:relative;cursor:pointer;transition:background .2s}
-.calc-switch input::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#FFFFFF;transition:transform .2s}
-.calc-switch input:checked{background:#1D4ED8}
-.calc-switch input:checked::after{transform:translateX(22px)}
-.calc-switch input:focus-visible,.stepper input:focus-visible{outline:3px solid #8FB0FF;outline-offset:3px}
-.stepper{flex:0 0 auto;display:flex;align-items:center;border:1px solid #3A4A66;border-radius:12px;overflow:hidden}
-.stepper button{width:44px;height:44px;border:0;background:#13284A;color:#FFFFFF;font:600 22px Inter,sans-serif;cursor:pointer}
-.stepper button:hover:not(:disabled){background:#1D4ED8}
-.stepper button:disabled{color:#5B6880;cursor:default}
-.stepper button:focus-visible{outline:3px solid #8FB0FF;outline-offset:-3px}
-.stepper input{width:56px;height:44px;border:0;background:#0B1B33;color:#FFFFFF;text-align:center;font:700 18px Manrope,sans-serif;-moz-appearance:textfield}
-.stepper input::-webkit-inner-spin-button,.stepper input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
-@media(prefers-reduced-motion:reduce){.calc-switch input,.calc-switch input::after{transition:none}}
 </style>
 </head>
 <body>
@@ -317,57 +302,26 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 <p style="margin: 0 0 14px; font-weight: 600; font-size: 14px; color: #1D4ED8">Pricing</p>
 <div style="display: flex; flex-wrap: wrap; gap: 24px 64px; align-items: flex-end; justify-content: space-between; margin-bottom: 48px">
 <h2 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; font-size: 44px; line-height: 1.1; letter-spacing: -0.03em; max-width: 620px">Odoo ERP Pricing for Singapore SMEs</h2>
-<p style="margin: 0; color: #46546B; max-width: 440px">Pick your number of users and companies to see an estimate straight away. Data migration, hosting and everything else are quoted after a free review, and we agree the price with you before any work begins.</p>
+<p style="margin: 0; color: #46546B; max-width: 440px">One simple per-user price. Data migration, hosting and everything else are quoted after a free review, and we agree the price with you before any work begins.</p>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
 
-<form id="calc" onsubmit="return false" style="flex: 1 1 420px; min-width: 0; margin: 0; padding: clamp(24px, 6vw, 40px); border-radius: 22px; background: #0B1B33; color: #FFFFFF; display: flex; flex-direction: column; gap: 24px; box-shadow: 0 30px 60px -30px rgba(11,27,51,0.45)">
-<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
-<h3 style="margin: 0; font-family: Manrope, sans-serif; font-size: 20px">Price calculator</h3>
-<span style="padding: 6px 12px; border-radius: 999px; background: #13284A; color: #8FB0FF; font-size: 13px; font-weight: 600">Odoo ERP implementation</span>
-</div>
-
-<div class="calc-row">
+<div style="flex: 1 1 420px; min-width: 0; margin: 0; padding: clamp(24px, 6vw, 40px); border-radius: 22px; background: #0B1B33; color: #FFFFFF; display: flex; flex-direction: column; gap: 24px; box-shadow: 0 30px 60px -30px rgba(11,27,51,0.45)">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #13284A; color: #8FB0FF; font-size: 13px; font-weight: 600">Odoo ERP</span>
 <div>
-<label for="calc-users" style="display: block; font-weight: 600">Number of users</label>
-<p id="calc-users-note" style="margin: 4px 0 0; font-size: 14px; color: #9FB0CC">First user included, then S$<span data-per-user></span> per user, up to <span data-max-users></span></p>
+<p style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; line-height: 1; letter-spacing: -0.04em"><span style="font-size: 32px; vertical-align: top; position: relative; top: 10px; margin-right: 6px; color: #8FB0FF">USD</span><span style="font-size: clamp(56px, 15vw, 88px)">13.50</span></p>
+<p style="margin: 12px 0 0; font-family: Manrope, sans-serif; font-size: 22px; font-weight: 700; color: #C9D3E3">per user per month</p>
 </div>
-<div class="stepper">
-<button type="button" data-for="calc-users" data-step="-1" aria-label="Fewer users">−</button>
-<input id="calc-users" type="number" inputmode="numeric" min="1" value="1" aria-describedby="calc-users-note">
-<button type="button" data-for="calc-users" data-step="1" aria-label="More users">+</button>
-</div>
-</div>
-
-<div class="calc-row">
-<div>
-<label for="calc-companies" style="display: block; font-weight: 600">Number of companies</label>
-<p id="calc-companies-note" style="margin: 4px 0 0; font-size: 14px; color: #9FB0CC">Run several companies in one Odoo, at no extra cost</p>
-</div>
-<div class="stepper">
-<button type="button" data-for="calc-companies" data-step="-1" aria-label="Fewer companies">−</button>
-<input id="calc-companies" type="number" inputmode="numeric" min="1" value="1" aria-describedby="calc-companies-note">
-<button type="button" data-for="calc-companies" data-step="1" aria-label="More companies">+</button>
-</div>
-</div>
-
-<div style="border-top: 1px solid #22385C; padding-top: 24px">
-<p style="margin: 0 0 4px; color: #9FB0CC; font-size: 15px; font-weight: 500">Your estimate</p>
-<p aria-live="polite" style="margin: 0; font-family: Manrope, sans-serif; font-weight: 800; line-height: 1; letter-spacing: -0.04em"><span style="font-size: 32px; vertical-align: top; position: relative; top: 10px; margin-right: 4px; color: #8FB0FF">S$</span><span id="calc-total" style="font-size: clamp(56px, 15vw, 88px)">2,500</span></p>
-<ul id="calc-lines" style="margin: 16px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #C9D3E3"></ul>
-</div>
-
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: auto">
-<a id="calc-email" href="mailto:askme@accentuate.com.sg?subject=Odoo%20ERP%20quote%20request" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 12px; background: #1D4ED8; color: #FFFFFF; font-weight: 600"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Email us for a quote</a>
+<a href="mailto:askme@accentuate.com.sg?subject=Odoo%20ERP%20quote%20request" style="display: inline-flex; align-items: center; gap: 10px; padding: 16px 26px; border-radius: 12px; background: #1D4ED8; color: #FFFFFF; font-weight: 600"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>Email us for a quote</a>
 <a href="#demo" style="padding: 16px 26px; border-radius: 12px; border: 1px solid #3A4A66; color: #FFFFFF; font-weight: 600">Talk to an Odoo Expert</a>
 </div>
 <p style="margin: 0; font-size: 15px; color: #C9D3E3">Email app didn't open? Write to us at <a href="mailto:askme@accentuate.com.sg" style="color: #FFFFFF; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; user-select: all">askme@accentuate.com.sg</a></p>
-<p style="margin: 0; font-size: 13px; color: #9FB0CC">One-off implementation estimate in SGD, before GST. Odoo licence fees are separate. Final price confirmed after a free review of your requirements.</p>
-</form>
+</div>
 
 <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <div style="padding: clamp(24px, 6vw, 32px); border-radius: 22px; background: #F6F7F9">
-<h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 20px">Every estimate includes</h3>
+<h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 20px">Every plan includes</h3>
 <ul style="margin: 12px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; color: #46546B">
 <li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Review of your current processes and priorities</span></li>
 <li style="display: flex; gap: 12px; align-items: flex-start"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1D4ED8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex: 0 0 auto; margin-top: 2px"><path d="M5 12l5 5 9-10"></path></svg><span>Set-up of the Odoo applications you start with</span></li>
@@ -377,7 +331,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 </div>
 <div style="padding: clamp(24px, 6vw, 32px); border-radius: 22px; background: #FFFFFF; border: 1px solid #E3E7EE; flex: 1 1 auto">
 <h3 style="margin: 0 0 8px; font-family: Manrope, sans-serif; font-size: 20px">Everything else needs a quotation</h3>
-<p style="margin: 0 0 18px; color: #46546B; font-size: 15px">The calculator covers users and companies. Data migration, hosting and anything beyond that need an additional quotation, which we prepare after a short call about your requirements.</p>
+<p style="margin: 0 0 18px; color: #46546B; font-size: 15px">Data migration, hosting and anything beyond your users need an additional quotation, which we prepare after a short call about your requirements.</p>
 <ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px">
 <li style="padding: 14px 16px; border-radius: 12px; background: #F6F7F9; border: 1px solid #E3E7EE; font-weight: 600; font-size: 15px">Data migration</li>
 <li style="padding: 14px 16px; border-radius: 12px; background: #F6F7F9; border: 1px solid #E3E7EE; font-weight: 600; font-size: 15px">Hosting</li>
@@ -414,7 +368,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 <details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Can Odoo be customised?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes. Odoo can be configured and customised for business-specific workflows, approvals, reports and integrations. We first check whether the standard system can meet the requirement before recommending development.</p></details>
 <details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Can Odoo integrate with our current systems?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes, subject to the integration options provided by the external platform. Connections may be developed using APIs, webhooks or automation tools such as n8n.</p></details>
 <details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">How long does an Odoo implementation take?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">A focused implementation may take several weeks. A larger project involving multiple departments, customisation, integration or multiple companies may take several months.</p></details>
-<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">How much does Odoo ERP cost?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Odoo ERP implementation starts at S$2,500 including your first user, plus S$15 for each additional user, with multiple companies at no extra cost. Use the price calculator above to estimate the cost. Data migration, hosting, extra applications, customisation, integrations, reports and ongoing support need an additional quotation, which we prepare after reviewing your requirements.</p></details>
+<details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">How much does Odoo ERP cost?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Odoo ERP is USD 13.50 per user per month. Data migration, hosting, extra applications, customisation, integrations, reports and ongoing support need an additional quotation, which we prepare after reviewing your requirements.</p></details>
 <details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Can our existing data be migrated?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes. Depending on the agreed scope, customers, suppliers, products, opening balances, stock and outstanding transactions can be prepared for migration. The source data should be reviewed and cleaned before migration.</p></details>
 <details style="border-bottom: 1px solid #E3E7EE; padding: 22px 0"><summary style="display: flex; justify-content: space-between; gap: 16px"><h3 style="margin: 0; font-family: Manrope, sans-serif; font-weight: 700; font-size: 19px">Does Accentuate provide support after go-live?</h3><span class="faq-plus" style="color: #1D4ED8; font-size: 24px; line-height: 1">+</span></summary><p style="margin: 12px 0 0; color: #46546B">Yes. Accentuate provides go-live assistance, stabilisation support and ongoing support arrangements based on the agreed business requirements.</p></details>
 </div>
@@ -470,79 +424,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1D
 </footer>
 
 </div>
-<script>
-/* Odoo price calculator. Change the prices here (SGD, one-off, before GST). */
-(function () {
-  var PRICE = {
-    base: 2500,          // starting price for the implementation, includes the first user
-    includedUsers: 1,
-    perUser: 15,         // each user above includedUsers
-    maxUsers: 50,        // above this, ask for a quotation
-    perCompany: 0,       // each company
-    maxCompanies: 20     // above this, ask for a quotation
-  };
-  var f = document.getElementById('calc');
-  if (!f) return;
-  var fields = {
-    'calc-users': { el: document.getElementById('calc-users'), max: PRICE.maxUsers },
-    'calc-companies': { el: document.getElementById('calc-companies'), max: PRICE.maxCompanies }
-  };
-  var total = document.getElementById('calc-total');
-  var lines = document.getElementById('calc-lines');
-  var email = document.getElementById('calc-email');
-  var money = function (n) { return n.toLocaleString('en-SG'); };
-  var plural = function (n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); };
-  f.querySelectorAll('[data-per-user]').forEach(function (el) { el.textContent = money(PRICE.perUser); });
-  f.querySelectorAll('[data-max-users]').forEach(function (el) { el.textContent = PRICE.maxUsers; });
-  Object.keys(fields).forEach(function (id) { fields[id].el.max = fields[id].max; });
-
-  function count(id) {
-    var x = fields[id], n = parseInt(x.el.value, 10);
-    return Math.max(1, Math.min(x.max, isNaN(n) ? 1 : n));
-  }
-  function render() {
-    var u = count('calc-users'), c = count('calc-companies');
-    var extra = Math.max(0, u - PRICE.includedUsers);
-    var rows = [['Odoo ERP implementation, ' + plural(PRICE.includedUsers, 'user') + ' included', PRICE.base]];
-    if (extra) rows.push([plural(extra, 'extra user') + ' × S$' + money(PRICE.perUser), extra * PRICE.perUser]);
-    rows.push(
-      [c + (c === 1 ? ' company' : ' companies') + (PRICE.perCompany ? ' × S$' + money(PRICE.perCompany) : ''), c * PRICE.perCompany]
-    );
-    var sum = rows.reduce(function (s, r) { return s + r[1]; }, 0);
-    total.textContent = money(sum);
-    // The email button carries this estimate, so the visitor only has to add their details.
-    var body = ['Hi Accentuate,', '', 'I would like a quote for Odoo ERP.', '',
-      'Users: ' + u, 'Companies: ' + c, 'Calculator estimate: S$' + money(sum), '',
-      'Company name:', 'Anything else we need (data migration, hosting, other apps):', '', 'Thank you'].join('\n');
-    email.href = 'mailto:askme@accentuate.com.sg?subject=' + encodeURIComponent('Odoo ERP quote request') + '&body=' + encodeURIComponent(body);
-    lines.innerHTML = '';
-    rows.forEach(function (r) {
-      var li = document.createElement('li');
-      li.style.cssText = 'display:flex;justify-content:space-between;gap:16px';
-      var a = document.createElement('span'); a.textContent = r[0];
-      var b = document.createElement('span'); b.textContent = r[1] ? 'S$' + money(r[1]) : 'Included'; b.style.whiteSpace = 'nowrap';
-      li.append(a, b);
-      lines.appendChild(li);
-    });
-    f.querySelectorAll('[data-for]').forEach(function (b) {
-      var n = count(b.dataset.for);
-      b.disabled = b.dataset.step < 0 ? n <= 1 : n >= fields[b.dataset.for].max;
-    });
-  }
-  f.querySelectorAll('[data-for]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var id = b.dataset.for;
-      fields[id].el.value = count(id) + Number(b.dataset.step);
-      render();
-    });
-  });
-  Object.keys(fields).forEach(function (id) {
-    var el = fields[id].el;
-    el.addEventListener('input', render);
-    el.addEventListener('change', function () { el.value = count(id); render(); });
-  });
-  render();
-})();
-</script>
 </body>
 </html>

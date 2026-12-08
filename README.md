@@ -78,6 +78,4 @@ vercel --prod # production
 
 ## Still to do before launch
 
-- Odoo ERP price calculator: confirm the user and company limits in the `PRICE` object at the
-  bottom of `odoo-erp.html` (currently up to 50 users and 20 companies; above that, a quotation).
 - Confirm brand colours and the module descriptions with Accentuate.
